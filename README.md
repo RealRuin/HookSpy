@@ -7,5 +7,5 @@ but don't worry it shouldn't break the game
 
 Loadstring:
 ```luau
-locadstring(game:HttpGet("https://raw.githubusercontent.com/RealRuin/HookSpy/refs/heads/main/source.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/RealRuin/HookSpy/refs/heads/main/source.luau"))()
 ```
